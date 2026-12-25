@@ -71,9 +71,9 @@ This applies to emails, SMS, WhatsApp, notifications, order statuses and anythin
 ## Where it is used in the code
 
 - `flael-x/`: palette, fonts and `themeColor: #2a1126` follow the kit. `flael-x/public/brand/` holds the app icon and the 192 and 512 px PWA icons.
-- `Dashboard/`: **does not follow the kit.** It uses an ink and jade palette (`Dashboard/src/styles.css`), Schibsted Grotesk, and a redrawn logo in `Dashboard/public/favicon.svg`.
+- `Dashboard/`: follows the kit since 2026-12-25. Palette and fonts are in `Dashboard/src/styles.css` (Tenor Sans for h1 and large figures, Jost for the rest). The logo is the supplied SVGs in `Dashboard/src/assets/brand/` (`Logo` and `StackedLogo` in `src/components/Logo.tsx`), and `public/favicon.svg` is the supplied app icon. The old draw-in animation of the redrawn curves is gone, because the official symbol is a filled shape.
 
 ## Gaps
 
-- The kit has no colours for success, warning or error. The dashboard needs them (stock levels, order states). Until chosen, derive them from the palette and keep them muted. See [[Open Questions]].
+- The kit has no colours for success, warning or error. The dashboard needs them (stock levels, order states), so it uses its own muted set, **chosen while building, not by the kit**: success `#2F6B4F` on `#E3EFE8`, warning `#8A5A12` on `#F6E9D0`, danger `#B3261E` on `#F8DFDC`. Danger is kept clearly away from claret, which is the primary button colour. Confirm with the designer ([[Open Questions]]).
 - No guidance for dense admin screens (tables, forms). The kit is written for customers.

@@ -6,7 +6,7 @@ updated: 2026-12-25
 
 # Backend
 
-The .NET API in `Backend/` (its own git repo, branch `main`, nothing committed yet). Frontend: [[Frontend]]. Product scope: [[PRD V1]]. The repo's own `README.md` has the run commands and the full configuration table; this note holds the decisions and what to keep true.
+The .NET API in `Backend/` (repo `Hydorgen-Technologies/FLAEL-X-BACKEND`, branch `main`). Frontend: [[Frontend]]. Product scope: [[PRD V1]]. The repo's own `README.md` has the run commands and the full configuration table; this note holds the decisions and what to keep true.
 
 **Status:** set up on 2026-12-25. One slice works: products (list, get by slug, create). Built and tested on this machine; **not deployed, and not connected to the frontend**.
 

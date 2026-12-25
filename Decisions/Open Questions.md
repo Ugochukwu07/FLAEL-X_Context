@@ -15,7 +15,10 @@ Everything waiting on a person or still unproven, gathered from across the notes
 - [ ] Frontend to backend: the frontend repo has no `.env.example`, so which variable holds the API address? The backend allows `http://localhost:3000` by CORS in development ([[Frontend]], [[Backend]])
 - [ ] Is MySQL the right database for FLAEX? Chosen because the reference project uses it, never confirmed ([[Backend]])
 - [ ] Identity provider for customer and admin login (the PRD needs admin 2FA and roles Owner, Admin, Operations, Content editor). Until chosen, no real login works against the API ([[Backend]])
-- [ ] Where does the backend run, and is `Backend/` pushed to its own GitHub repo? It has a local git repo and no remote ([[Backend]])
+- [ ] Where does the backend run? It is on GitHub as `Hydorgen-Technologies/FLAEL-X-BACKEND` but not deployed ([[Backend]])
+- [ ] The kit has no success, warning or error colours, and no guidance for dense admin screens. The dashboard uses muted colours chosen while building. Confirm them with the designer ([[Brand Kit]])
+- [ ] The design canvas with the pieces that carry customer details (business card back, letterhead, envelope, label, thank-you card back, email signature) is not in `FLAEL X brand kit/`. Add it, or the blanks cannot be filled ([[Brand Kit]])
+- [ ] Where does the 50 mm seal sticker go? If it carries the logo and is used on the outside of a parcel, that breaks PRD US-06. Confirm it is for inside only ([[Brand Kit]], [[PRD V1]])
 - [ ] The committed `undefined/` folder in `flael-x` holds two screenshots (`checkout-filled-390.png`, `order-confirmed-390.png`) and looks accidental. Delete it? ([[Frontend]])
 - [ ] Where is the frontend deployed, and from which branch? Not in the PRD
 
