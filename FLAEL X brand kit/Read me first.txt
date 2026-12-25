@@ -1,0 +1,14 @@
+FLAEL X brand kit
+
+logo/    SVG and PDF are vector files for printers and designers. PNG is for everyday use.
+         on-light is for pale backgrounds, on-dark for dark ones. symbol-small-size is for anything under 32 px.
+print/   PDFs with 3 mm bleed on every side and no crop marks. Finished sizes:
+         business card 90 x 55 mm, thank-you card A6 (105 x 148 mm), seal sticker 50 mm circle (die cut),
+         tissue paper 500 x 700 mm.
+         Colours are RGB. Ask your printer to convert them, and approve a printed proof first.
+social/  Ready-to-post PNG images.
+
+Pieces that carry your own details (business card back, letterhead, envelope, label, thank-you card back,
+email signature) are on the design canvas with the blanks in square brackets.
+
+Fonts: Tenor Sans and Jost, both free from Google Fonts.
